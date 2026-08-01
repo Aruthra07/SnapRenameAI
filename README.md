@@ -405,7 +405,8 @@ This demonstrates a complete cloud-native deployment using managed AWS services.
 
 # ☁ Amazon S3 Bucket
 
-![Amazon S3 Bucket](assets/bucket.png)
+![Amazon S3 Bucket] <img width="1920" height="1080" alt="bucket" src="https://github.com/user-attachments/assets/48565040-12aa-46b3-872f-070937e8a379" />
+
 
 Amazon S3 serves as the application's storage layer.
 
@@ -421,7 +422,9 @@ This event-driven architecture removes the need for polling or manual execution.
 
 # ⚡ AWS Lambda Function
 
-![Lambda Function](assets/function.png)
+![Lambda Function]<img width="1898" height="877" alt="function" src="https://github.com/user-attachments/assets/9408fd12-f5cc-4358-8ea3-a33a23a9dceb" />
+
+
 
 AWS Lambda contains the core business logic of SnapRenameAI.
 
@@ -441,7 +444,8 @@ Because Lambda is serverless, there is no infrastructure to manage.
 
 # 🔄 S3 Trigger Configuration
 
-![Lambda Trigger](assets/trigger.png)
+![Lambda Trigger]
+
 
 This screenshot shows the automatic integration between Amazon S3 and AWS Lambda.
 
@@ -485,7 +489,8 @@ Using IAM roles keeps credentials secure and follows AWS security best practices
 
 # 🌐 API Gateway Integration
 
-![API Gateway](assets/api_integration.png)
+![API Gateway]<img width="916" height="775" alt="deployment_proof" src="https://github.com/user-attachments/assets/c9597181-4934-434e-8072-0cfd381fcd06" />
+
 
 Amazon API Gateway was configured to expose the backend through an HTTP endpoint.
 
@@ -497,7 +502,8 @@ Although the current implementation primarily uses S3 Event Notifications, API G
 
 # 📊 CloudWatch Monitoring
 
-![CloudWatch](assets/cloudwatch.png)
+![CloudWatch]<img width="865" height="802" alt="cloudwatchlog_stream" src="https://github.com/user-attachments/assets/04447134-82e7-4cfc-b7dc-78b522054767" />
+
 
 Amazon CloudWatch provides complete visibility into application execution.
 
@@ -558,7 +564,8 @@ This demonstrates how Generative AI can simplify repetitive file organization ta
 
 # ✅ Deployment Verification
 
-![Deployment Verification](assets/deployment_proof.png)
+![Deployment Verification]<img width="796" height="612" alt="file_rename" src="https://github.com/user-attachments/assets/f25e727d-bf9f-4500-a4d3-1938c55caa30" />
+
 
 This screenshot confirms that the AWS resources have been successfully configured and deployed.
 
@@ -575,7 +582,8 @@ Deployment verification includes:
 
 # 🎉 Final Output
 
-![Generated Filename](assets/renamed_files_proof.png)
+![Generated Filename]<img width="1695" height="435" alt="renamed_files proof" src="https://github.com/user-attachments/assets/47f5ea0b-08df-4023-a4ea-d85cd2cf23f9" />
+
 
 The application successfully processes uploaded images through the complete serverless workflow and generates AI-powered filename suggestions.
 
