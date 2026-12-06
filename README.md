@@ -1,4 +1,4 @@
-# SnapRenameAI01
+# SnapRenameAI
 Project Overview
 Features
 AWS Services
